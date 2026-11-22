@@ -3,14 +3,14 @@
 cask "agneta" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.4.0"
-  sha256 arm:   "666f55d66b1cd87c0bd52dfb4a8820bd7ba9a419075b6960b1d31ad947fcf0aa",
-         intel: "c5040f1271ebf9b738cc17689c4896375c602d230f4e32de26114876a8c952a9"
+  version "0.8.0"
+  sha256 arm:   "4751b351bbddf8b2c6a2afd70fa9d44fd05f93fe977285a41736246510b1dce6",
+         intel: "2f4ebf4e71c6b69eccb9da325f014f7391a8e5bb5b2d68c5c59f06634d8803c5"
 
   url "https://github.com/olofd/agneta/releases/download/v#{version}/Agneta-#{version}-#{arch}.dmg"
   name "Agneta"
   desc "Give Mac apps an AI agent you control"
-  homepage "https://github.com/olofd/agneta"
+  homepage "https://agneta.dahlbom.io"
 
   livecheck do
     url :url
@@ -32,4 +32,8 @@ cask "agneta" do
     "~/Library/Logs/Agneta",
     "~/Library/Preferences/com.objectivecoder.agneta.plist",
   ]
+
+  caveats <<~EOS
+    Open Agneta from Applications. It lives in the menu bar (the linked rings beside the clock), not in the Dock.
+  EOS
 end
