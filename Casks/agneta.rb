@@ -3,9 +3,9 @@
 cask "agneta" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.9.1"
-  sha256 arm:   "729fadb3688c2e82dcdf7de827981730bcfdb581aac09c51f1372e081e83ecf0",
-         intel: "ea607014d0cf57c018d6aca21df722b190aa526856eb1df8a6dd092e680f2b7c"
+  version "0.10.0"
+  sha256 arm:   "2ff97834c02e62ba2de4746aed641ee587231fcbcad625bb50f03097f4ef1c30",
+         intel: "8c738dddec39cf1d49deee12e7bf71da9a5064e416a16a67e0f27a4b46c53fbb"
 
   url "https://github.com/olofd/agneta/releases/download/v#{version}/Agneta-#{version}-#{arch}.dmg"
   name "Agneta"
@@ -19,7 +19,7 @@ cask "agneta" do
 
   # Agneta updates itself (Sparkle); brew leaves that to it.
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Agneta.app"
 
