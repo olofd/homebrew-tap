@@ -3,9 +3,9 @@
 cask "agneta" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.14.1"
-  sha256 arm:   "f3929d60c46dd3ebe3241104ccee35ad8824ada73fa276393d498220791048bc",
-         intel: "4c80b65617e0ac7657b815f3e35fa3e8e8926f36ba8d8ebf91499bb2ff59c11c"
+  version "0.14.2"
+  sha256 arm:   "920bd1954a2b2ba873649dca2f7176def145493506305ac5f23504f67b1517b7",
+         intel: "9efd66de67cbc312726fa73b4e89b0c70f5d2fb84a4238c3386a6e1bc3b22b5f"
 
   url "https://github.com/olofd/agneta/releases/download/v#{version}/Agneta-#{version}-#{arch}.dmg"
   name "Agneta"
